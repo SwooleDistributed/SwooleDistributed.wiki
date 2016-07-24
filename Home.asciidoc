@@ -1,0 +1,27 @@
+Welcome to the SwooleDistributed wiki!
+
+SwooleDistributed 是swoole分布式系统的实现，他提供了一套基于swoole扩展的分布式通讯框架。
+
+SwooleDistributed 不仅提供了分布式搭建的必要设施，还提供了4大组件帮助你提高编写代码的效率，你既可以部署成单机模式也可以搭配dispatch模块构建集群系统。
+
+有别于传统的MVC架构，SwooleDistributed 主要应对的是rpc服务或者是通讯服务，也就是说MVC中的View模块是没有实际意义的，所以在SwooleDistributed 中仅存在Model和Controller，另外为了方便开发我们额外添加了2个组件分别是Task和Timer。
+
+Task组件主要是处理异步任务，由于Task的设计结构简单只适合用于辅助swoole的worker进程，处理简单并不复杂的异步操作，如果你将他作为复杂耗时并且频繁调用的组件那是不可取的。
+
+Timer是封装好的定时器，他和Task组件关系密切，你可以通过Timer进行定时任务。
+
+目前提供便利的还有异步的Redis连接池，你可以方便简单的使用redis异步服务而不用担心连接池的问题，我们已经优雅的解决了。但值得注意的是所有的异步服务都只允许在worker进程中调用，task进程只能调用同步服务。
+
+未来将要实现的：
+
+1.异步的mysql服务，建立管理mysql连接池。
+
+2.mysql语法构建器，帮助快速构建mysql语句。
+
+3.Job服务组件的开发，结合消息队列系统实现分布式的异步任务。
+
+加入我们：
+
+SwooleDistributed 是一个开源的分布式框架，需要大家的支持与帮助
+
+开发交流群：569037921
