@@ -5,6 +5,7 @@ SwooleDistributed 是swoole分布式系统的实现，他提供了一套基于sw
 SwooleDistributed 不仅提供了分布式搭建的必要设施，还提供了4大组件帮助你提高编写代码的效率，你既可以部署成单机模式也可以搭配dispatch模块构建集群系统。
 
 有别于传统的MVC架构，SwooleDistributed 主要应对的是rpc服务或者是通讯服务，也就是说MVC中的View模块是没有实际意义的，所以在SwooleDistributed 中仅存在Model和Controller，另外为了方便开发我们额外添加了2个组件分别是Task和Timer。
+最新版本支持HTTP，已完善MVC结构，并包含一个开源模版引擎。
 
 Task组件主要是处理异步任务，由于Task的设计结构简单只适合用于辅助swoole的worker进程，处理简单并不复杂的异步操作，如果你将他作为复杂耗时并且频繁调用的组件那是不可取的。
 
